@@ -3,10 +3,10 @@ Avand la dispozitie o suta de situri Web oferind stiri (de exemplu, ziare electr
 
 Resurse suplimentare:
 
-  _        *  rssboard.org/rss-specification_
+  _*     rssboard.org/rss-specification_
 
-  _        *  programmableweb.com/category/news-services/api_
+  _*     programmableweb.com/category/news-services/api_
 
-  _*  developer.feedly.com_
+  _*     developer.feedly.com_
 
 Membrul echipei: Manager de proiect
