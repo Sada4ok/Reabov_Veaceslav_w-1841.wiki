@@ -18,6 +18,7 @@ Imaginea proiectului:
 Limbajele folosite:
   * C++
   * Java
+
 Biblioteci/Framework-uri:
   * string
   * iomanip
