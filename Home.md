@@ -11,4 +11,5 @@ Resurse suplimentare:
 
 Membrul echipei: Manager de proiect
 Imaginea proiectului:
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.smooth-step.com%2Fproducts%2Fnews-manager&psig=AOvVaw1B7E3R-jG6pmdBojaCQCNJ&ust=1631863059332000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNj3oOL5gvMCFQAAAAAdAAAAABAD)
