@@ -11,5 +11,15 @@ Resurse suplimentare:
 
 Membrul echipei: Manager de proiect
 Imaginea proiectului:
-
 ![](https://www.smooth-step.com/images/content/news_manager_eng4.jpg)
+
+Limbajele folosite:
+  * C++
+  * Java
+Biblioteci/Framework-uri:
+  * <string>
+  * <iomanip>
+  * <iostream>
+  #  Spring framework
+  #  Hibernate
+  #  Struts
